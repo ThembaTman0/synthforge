@@ -144,6 +144,24 @@ Full technical detail - the exact resolution priority, relationship rules,
 and configuration reference - is in
 [synthforge-v1-spec.md](synthforge-v1-spec.md).
 
+## How this was built
+
+SynthForge was built with AI assistance (Claude Code). I decide the scope,
+approve the spec ([synthforge-v1-spec.md](synthforge-v1-spec.md)), review
+the changes, run the releases and maintain the project. The commit history
+shows the AI co-authorship in its `Co-Authored-By` trailers.
+
+What I rely on to check the work, rather than trusting how it was written:
+
+- an automated test suite, including integration tests against a real
+  database;
+- CI on every push, covering Spring Boot 4.1 and 3.5;
+- the library running in a separate project of mine (taskmanager) against
+  the published Maven Central artifact;
+- a deliberately short list of non-goals in the spec.
+
+If you find a bug or something unclear, open an issue and I'll look at it.
+
 ## License
 
 [MIT](LICENSE)
